@@ -1,0 +1,10 @@
+import { Pool } from 'pg';
+import dotenv from 'dotenv';
+
+dotenv.config({ path: '../.env' }); // Assuming .env is at the root
+// console.log(process.env.DATABASE_URL)
+const pool = new Pool({
+  connectionString: process.env.DATABASE_URL,
+});
+
+export default pool;
